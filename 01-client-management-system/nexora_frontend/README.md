@@ -6,6 +6,10 @@ Nexora Consulting is a web-based Client Management System prototype designed to 
 
 The project aims to reduce the difficulties associated with managing client information across multiple channels.
 
+## Website Preview
+
+![Nexora Consulting Homepage](screenshots/homepage.png)
+
 ## Features
 
 - **Client Registration:** Allows new clients to create an account.
