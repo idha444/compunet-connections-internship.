@@ -32,6 +32,21 @@ Explored Python programming fundamentals, including data types, type conversion,
 
 Practised intermediate Python concepts, including data structures, functions, and memory management, through hands-on programming exercises.
 
+### Task 4 – Python OOP Concepts and FastAPI
+
+Learned and implemented Python Object-Oriented Programming concepts and explored FastAPI setup and API development.
+
+**Concepts Covered:**
+- Classes and Objects
+- Inheritance
+- Encapsulation
+- Polymorphism
+- Abstract Classes
+- FastAPI Setup
+- GET and POST API Endpoints
+- Path and Query Parameters
+- Pydantic Models
+
 ---
 
 ## Repository Structure
@@ -40,6 +55,7 @@ Practised intermediate Python concepts, including data structures, functions, an
 compunet-connections-internship/
 │
 ├── README.md
+├── .gitignore
 ├── index.html
 │
 ├── 01-client-management-system/
@@ -53,7 +69,16 @@ compunet-connections-internship/
 │
 ├── task1.py
 ├── task2.py
-└── task3.py
+├── task3.py
+│
+└── task 4/
+    ├── abstractclass.py
+    ├── class, inheritance.py
+    ├── encapsulation.py
+    ├── polymorphism.py
+    │
+    └── fastapi_practice/
+        └── main.py
 ```
 
 More projects and assignments will be added as the internship progresses.
