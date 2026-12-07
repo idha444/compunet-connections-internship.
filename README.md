@@ -1,7 +1,5 @@
 # Compunet Connections Internship
 
-Welcome to my internship project repository!
-
 This repository contains the projects, assignments, and practical work completed as part of my internship at **Compunet Connections**.
 
 ## Projects
