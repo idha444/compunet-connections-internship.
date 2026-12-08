@@ -1,5 +1,7 @@
 # Compunet Connections Internship
 
+Welcome to my internship project repository!
+
 This repository contains the projects, assignments, and practical work completed as part of my internship at **Compunet Connections**.
 
 ## Projects
@@ -45,6 +47,22 @@ Learned and implemented Python Object-Oriented Programming concepts and explored
 - Path and Query Parameters
 - Pydantic Models
 
+### Task 5 – FastAPI with MySQL (CRUD Operations)
+
+Developed a REST API using FastAPI and MySQL to perform CRUD operations on employee records.
+
+**Features Implemented:**
+- Established a connection between FastAPI and MySQL.
+- Retrieved employee records using GET.
+- Added new employee records using POST.
+- Updated employee details using PUT.
+- Deleted employee records using DELETE.
+- Used environment variables to manage database credentials securely.
+
+**Technologies Used:** Python, FastAPI, MySQL, Pydantic, mysql-connector-python, python-dotenv
+
+**Concepts Covered:** REST APIs, CRUD Operations, HTTP Methods, Database Connectivity, and Environment Variables.
+
 ---
 
 ## Repository Structure
@@ -69,14 +87,16 @@ compunet-connections-internship/
 ├── task2.py
 ├── task3.py
 │
-└── task 4/
-    ├── abstractclass.py
-    ├── class, inheritance.py
-    ├── encapsulation.py
-    ├── polymorphism.py
-    │
-    └── fastapi_practice/
-        └── main.py
+├── task 4/
+│   ├── abstractclass.py
+│   ├── class, inheritance.py
+│   ├── encapsulation.py
+│   ├── polymorphism.py
+│   └── fastapi_practice/
+│       └── main.py
+│
+└── task 5/
+    └── main.py
 ```
 
 More projects and assignments will be added as the internship progresses.
