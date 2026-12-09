@@ -63,6 +63,26 @@ Developed a REST API using FastAPI and MySQL to perform CRUD operations on emplo
 
 **Concepts Covered:** REST APIs, CRUD Operations, HTTP Methods, Database Connectivity, and Environment Variables.
 
+### Task 6 – FastAPI with ORM and Advanced Python Concepts
+
+Developed a FastAPI application integrated with MySQL using SQLAlchemy ORM. Implemented database operations using ORM models and explored advanced Python concepts through practical coding exercises.
+
+**Features Implemented:**
+- Integrated SQLAlchemy ORM with FastAPI and MySQL.
+- Created database models using SQLAlchemy.
+- Configured database engines, connections, and sessions.
+- Implemented Create, Read, Update, and Delete operations using ORM.
+- Used FastAPI dependency injection with `Depends()` for database session management.
+- Tested API endpoints using Swagger UI.
+- Practised creating and applying custom Python decorators.
+- Explored generators using `yield` and `next()`.
+- Implemented descriptors using `__get__()` and `__set__()`.
+- Practised type hints and Python typing concepts.
+
+**Technologies Used:** Python, FastAPI, SQLAlchemy, MySQL, Pydantic, mysql-connector-python, python-dotenv, Uvicorn
+
+**Concepts Covered:** Object Relational Mapping (ORM), Database Sessions, Dependency Injection, CRUD Operations, Decorators, Generators, Descriptors, and Typing.
+
 ---
 
 ## Repository Structure
@@ -95,8 +115,18 @@ compunet-connections-internship/
 │   └── fastapi_practice/
 │       └── main.py
 │
-└── task 5/
-    └── main.py
+├── task 5/
+│   └── main.py
+│
+└── task 6/
+    ├── database.py
+    ├── models.py
+    ├── main.py
+    ├── test_orm.py
+    ├── decorators.py
+    ├── generators.py
+    ├── descriptors.py
+    └── typing_practice.py
 ```
 
 More projects and assignments will be added as the internship progresses.
