@@ -83,6 +83,23 @@ Developed a FastAPI application integrated with MySQL using SQLAlchemy ORM. Impl
 
 **Concepts Covered:** Object Relational Mapping (ORM), Database Sessions, Dependency Injection, CRUD Operations, Decorators, Generators, Descriptors, and Typing.
 
+### Task 7 – FastAPI with ORM (Task Management API)
+
+Developed a simple Task Management API using FastAPI, SQLAlchemy ORM, and MySQL.
+
+**Features Implemented:**
+- Created new tasks using POST.
+- Retrieved all tasks and individual tasks using GET.
+- Updated existing tasks using PUT.
+- Deleted tasks using DELETE.
+- Managed database sessions using SQLAlchemy.
+- Used Pydantic schemas for request validation.
+- Handled missing task IDs using HTTP 404 responses.
+- Tested API endpoints using Swagger UI.
+
+**Technologies Used:** Python, FastAPI, SQLAlchemy, MySQL, Pydantic, mysql-connector-python, python-dotenv, Uvicorn.
+
+**Concepts Covered:** ORM, Database Models, Sessions, Dependency Injection, CRUD Operations, Pydantic Schemas, HTTP Exception Handling.
 ---
 
 ## Repository Structure
@@ -118,15 +135,21 @@ compunet-connections-internship/
 ├── task 5/
 │   └── main.py
 │
-└── task 6/
+├── task 6/
+│   ├── database.py
+│   ├── models.py
+│   ├── main.py
+│   ├── test_orm.py
+│   ├── decorators.py
+│   ├── generators.py
+│   ├── descriptors.py
+│   └── typing_practice.py
+│
+└── task 7/
     ├── database.py
-    ├── models.py
     ├── main.py
-    ├── test_orm.py
-    ├── decorators.py
-    ├── generators.py
-    ├── descriptors.py
-    └── typing_practice.py
-```
+    ├── models.py
+    └── schemas.py
 
 More projects and assignments will be added as the internship progresses.
+```
