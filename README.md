@@ -100,6 +100,25 @@ Developed a simple Task Management API using FastAPI, SQLAlchemy ORM, and MySQL.
 **Technologies Used:** Python, FastAPI, SQLAlchemy, MySQL, Pydantic, mysql-connector-python, python-dotenv, Uvicorn.
 
 **Concepts Covered:** ORM, Database Models, Sessions, Dependency Injection, CRUD Operations, Pydantic Schemas, HTTP Exception Handling.
+
+### Task 8 – FastAPI Student Result Portal with JWT Authentication
+
+Developed a Student Result Portal using FastAPI, MySQL, and SQLAlchemy ORM, with JWT-based authentication to provide authorised access to API endpoints.
+
+**Features Implemented:**
+- Created Student and Result database models.
+- Established a one-to-many relationship between students and results.
+- Implemented APIs to create and retrieve student records.
+- Implemented APIs to create and retrieve examination results.
+- Registered users with securely hashed passwords using bcrypt.
+- Implemented user login and JWT access token generation.
+- Protected student and result endpoints using JWT authentication.
+- Tested authenticated and unauthenticated API requests using Swagger UI.
+
+**Technologies Used:** Python, FastAPI, SQLAlchemy, MySQL, Pydantic, JWT, Passlib, bcrypt, python-jose, python-dotenv, Uvicorn.
+
+**Concepts Covered:** ORM Relationships, One-to-Many Relationships, Password Hashing, JWT Authentication, Token Verification, API Authorisation, and Dependency Injection.
+
 ---
 
 ## Repository Structure
@@ -145,11 +164,20 @@ compunet-connections-internship/
 │   ├── descriptors.py
 │   └── typing_practice.py
 │
-└── task 7/
-    ├── database.py
-    ├── main.py
-    ├── models.py
-    └── schemas.py
-
+├── task 7/
+│   ├── database.py
+│   ├── main.py
+│   ├── models.py
+│   └── schemas.py
+│
+├── task 8/
+│   ├── database.py
+│   ├── main.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── auth.py
+│   ├── .gitignore
+│   └── README.md
+│
 More projects and assignments will be added as the internship progresses.
 ```
