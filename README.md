@@ -14,7 +14,6 @@ A web-based client management platform designed to help consultancy businesses m
 
 ---
 
-
 ### Task 1 – Python Setup
 
 Set up the Python development environment and explored the essential tools and configurations required for Python programming. This task included Python installation, VS Code setup, and understanding PEP 8 coding standards.
