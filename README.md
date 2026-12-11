@@ -15,7 +15,6 @@ A web-based client management platform designed to help consultancy businesses m
 
 ---
 
-## Internship Tasks
 
 ### Task 1 – Python Setup
 
