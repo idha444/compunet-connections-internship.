@@ -1,7 +1,5 @@
 # Compunet Connections Internship
 
-Welcome to my internship project repository!
-
 This repository contains the projects, assignments, and practical work completed as part of my internship at **Compunet Connections**.
 
 ## Projects
@@ -138,6 +136,26 @@ Developed a Student Management API using FastAPI, SQLAlchemy ORM, Pydantic schem
 
 **Concepts Covered:** Modular Project Structure, ORM Models, Pydantic Schemas, Request and Response Validation, Database Sessions, Dependency Injection, and REST API Development.
 
+### Task 10 – FastAPI Relationships (To-Do Management API)
+
+Developed a To-Do Management API using FastAPI, SQLAlchemy ORM, and SQLite to understand database relationships and implement CRUD operations. Established a one-to-many relationship between Users and Tasks, allowing a user to manage multiple tasks.
+
+**Features Implemented:**
+- Created separate User and Task database models.
+- Established a one-to-many relationship between Users and Tasks using SQLAlchemy.
+- Implemented foreign key relationships between database tables.
+- Created APIs to register users and retrieve user records.
+- Implemented task creation, retrieval, updating, and deletion operations.
+- Retrieved all tasks associated with a particular user using `user.tasks`.
+- Retrieved the user associated with a particular task using `task.user`.
+- Implemented error handling for invalid user and task IDs.
+- Organised the application using separate models, schemas, and routers.
+- Tested API endpoints and database relationships using Swagger UI.
+
+**Technologies Used:** Python, FastAPI, SQLAlchemy, SQLite, Pydantic, Uvicorn.
+
+**Concepts Covered:** SQLAlchemy ORM Relationships, One-to-Many Relationships, Foreign Keys, Relationship Attributes, CRUD Operations, Pydantic Schemas, Modular Project Structure, and Dependency Injection.
+
 ---
 
 ## Repository Structure
@@ -216,6 +234,26 @@ compunet-connections-internship/
 │   ├── README.md
 │   └── requirements.txt
 │
+├── task 10/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── database.py
+│   │   ├── main.py
+│   │   ├── models/
+│   │   │   ├── __init__.py
+│   │   │   ├── user.py
+│   │   │   └── task.py
+│   │   ├── routers/
+│   │   │   ├── __init__.py
+│   │   │   ├── user.py
+│   │   │   └── task.py
+│   │   └── schemas/
+│   │       ├── __init__.py
+│   │       ├── user.py
+│   │       └── task.py
+│   ├── .gitignore
+│   ├── README.md
+│   └── requirements.txt
+│
 └── More projects and assignments will be added as the internship progresses.
 ```
-
