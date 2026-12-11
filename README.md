@@ -4,7 +4,6 @@ This repository contains the projects, assignments, and practical work completed
 
 ## Projects
 
-### Client Management System – Nexora Consulting
 
 A web-based client management platform designed to help consultancy businesses manage client registrations, profiles, and service enquiries through a centralized system.
 
