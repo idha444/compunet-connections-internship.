@@ -85,7 +85,7 @@ Developed a FastAPI application integrated with MySQL using SQLAlchemy ORM. Impl
 
 ### Task 7 – FastAPI with ORM (Task Management API)
 
-Developed a simple Task Management API using FastAPI, SQLAlchemy ORM, and MySQL.
+Developed a simple Task Management API using FastAPI and SQLAlchemy ORM.
 
 **Features Implemented:**
 - Created new tasks using POST.
@@ -118,6 +118,25 @@ Developed a Student Result Portal using FastAPI, MySQL, and SQLAlchemy ORM, with
 **Technologies Used:** Python, FastAPI, SQLAlchemy, MySQL, Pydantic, JWT, Passlib, bcrypt, python-jose, python-dotenv, Uvicorn.
 
 **Concepts Covered:** ORM Relationships, One-to-Many Relationships, Password Hashing, JWT Authentication, Token Verification, API Authorisation, and Dependency Injection.
+
+### Task 9 – FastAPI Schemas and Folder Structure
+
+Developed a Student Management API using FastAPI, SQLAlchemy ORM, Pydantic schemas, and SQLite. Organised the application into separate modules to maintain a clean and structured project architecture.
+
+**Features Implemented:**
+- Created a modular project structure with separate folders for models, schemas, and routers.
+- Configured SQLite database connectivity using SQLAlchemy.
+- Created a Student database model.
+- Implemented Pydantic schemas for student creation and response validation.
+- Created a POST endpoint to add student records.
+- Created a GET endpoint to retrieve all student records.
+- Used dependency injection with `Depends()` for database session management.
+- Implemented response validation using `response_model`.
+- Tested API endpoints and request validation using Swagger UI.
+
+**Technologies Used:** Python, FastAPI, SQLAlchemy, SQLite, Pydantic, Uvicorn.
+
+**Concepts Covered:** Modular Project Structure, ORM Models, Pydantic Schemas, Request and Response Validation, Database Sessions, Dependency Injection, and REST API Development.
 
 ---
 
@@ -179,5 +198,24 @@ compunet-connections-internship/
 │   ├── .gitignore
 │   └── README.md
 │
-More projects and assignments will be added as the internship progresses.
+├── task 9/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── database.py
+│   │   ├── main.py
+│   │   ├── models/
+│   │   │   ├── __init__.py
+│   │   │   └── student.py
+│   │   ├── routers/
+│   │   │   ├── __init__.py
+│   │   │   └── student.py
+│   │   └── schemas/
+│   │       ├── __init__.py
+│   │       └── student.py
+│   ├── .gitignore
+│   ├── README.md
+│   └── requirements.txt
+│
+└── More projects and assignments will be added as the internship progresses.
 ```
+
